@@ -7787,5 +7787,67 @@
       "airline": "flydubai",
       "duration": "4h 30m"
     }
+  },
+  "2026-12-08": {
+    "KL to CMB": {
+      "prices": [
+        {
+          "time": "09:20",
+          "price": 2048
+        }
+      ],
+      "airline": "Malaysia Airlines",
+      "duration": "3h 30m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "09:20",
+          "price": 849
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 45m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "09:20",
+          "price": 1048
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 25m"
+    },
+    "Chennai to CMB": {
+      "prices": [
+        {
+          "time": "09:20",
+          "price": 753
+        }
+      ],
+      "airline": "SriLankan",
+      "duration": "1h 20m"
+    },
+    "CMB to Dubai": {
+      "prices": [
+        {
+          "time": "09:20",
+          "price": 813
+        }
+      ],
+      "airline": "flydubai",
+      "duration": "5h 5m"
+    },
+    "Dubai to CMB": {
+      "prices": [
+        {
+          "time": "09:20",
+          "price": 956
+        }
+      ],
+      "airline": "flydubai",
+      "duration": "4h 30m"
+    }
   }
 }
