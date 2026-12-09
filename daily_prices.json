@@ -7880,6 +7880,10 @@
         {
           "time": "07:13",
           "price": 1077
+        },
+        {
+          "time": "15:45",
+          "price": 2277
         }
       ],
       "airline": "Batik Air",
@@ -7890,6 +7894,10 @@
         {
           "time": "07:13",
           "price": 751
+        },
+        {
+          "time": "15:45",
+          "price": 812
         }
       ],
       "airline": "SriLankan",
@@ -7900,10 +7908,44 @@
         {
           "time": "07:13",
           "price": 810
+        },
+        {
+          "time": "15:45",
+          "price": 814
         }
       ],
       "airline": "flydubai",
       "duration": "5h 5m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "15:45",
+          "price": 1518
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 45m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "15:45",
+          "price": 718
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 25m"
+    },
+    "Dubai to CMB": {
+      "prices": [
+        {
+          "time": "15:45",
+          "price": 1217
+        }
+      ],
+      "airline": "Qatar Airways",
+      "duration": "20h 20m"
     }
   }
 }
