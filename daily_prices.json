@@ -7947,5 +7947,67 @@
       "airline": "Qatar Airways",
       "duration": "20h 20m"
     }
+  },
+  "2026-12-10": {
+    "KL to CMB": {
+      "prices": [
+        {
+          "time": "07:06",
+          "price": 3097
+        }
+      ],
+      "airline": "SriLankan",
+      "duration": "3h 30m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "07:06",
+          "price": 1360
+        }
+      ],
+      "airline": "SriLankan",
+      "duration": "3h 45m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "07:06",
+          "price": 862
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 30m"
+    },
+    "Chennai to CMB": {
+      "prices": [
+        {
+          "time": "07:06",
+          "price": 749
+        }
+      ],
+      "airline": "SriLankan",
+      "duration": "1h 20m"
+    },
+    "CMB to Dubai": {
+      "prices": [
+        {
+          "time": "07:06",
+          "price": 808
+        }
+      ],
+      "airline": "flydubai",
+      "duration": "5h 5m"
+    },
+    "Dubai to CMB": {
+      "prices": [
+        {
+          "time": "07:06",
+          "price": 2043
+        }
+      ],
+      "airline": "Gulf Air",
+      "duration": "13h 15m"
+    }
   }
 }
