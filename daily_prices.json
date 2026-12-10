@@ -7954,6 +7954,10 @@
         {
           "time": "07:06",
           "price": 3097
+        },
+        {
+          "time": "19:20",
+          "price": 3636
         }
       ],
       "airline": "SriLankan",
@@ -7964,6 +7968,10 @@
         {
           "time": "07:06",
           "price": 1360
+        },
+        {
+          "time": "19:20",
+          "price": 899
         }
       ],
       "airline": "SriLankan",
@@ -7974,6 +7982,10 @@
         {
           "time": "07:06",
           "price": 862
+        },
+        {
+          "time": "19:20",
+          "price": 907
         }
       ],
       "airline": "IndiGo",
@@ -7984,6 +7996,10 @@
         {
           "time": "07:06",
           "price": 749
+        },
+        {
+          "time": "19:20",
+          "price": 835
         }
       ],
       "airline": "SriLankan",
@@ -7994,6 +8010,10 @@
         {
           "time": "07:06",
           "price": 808
+        },
+        {
+          "time": "19:20",
+          "price": 810
         }
       ],
       "airline": "flydubai",
@@ -8004,6 +8024,10 @@
         {
           "time": "07:06",
           "price": 2043
+        },
+        {
+          "time": "19:20",
+          "price": 1572
         }
       ],
       "airline": "Gulf Air",
