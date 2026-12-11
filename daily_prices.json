@@ -8033,5 +8033,67 @@
       "airline": "Gulf Air",
       "duration": "13h 15m"
     }
+  },
+  "2026-12-11": {
+    "KL to CMB": {
+      "prices": [
+        {
+          "time": "12:31",
+          "price": 4388
+        }
+      ],
+      "airline": "SriLankan",
+      "duration": "3h 30m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "12:31",
+          "price": 886
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 45m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "12:31",
+          "price": 951
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 25m"
+    },
+    "Chennai to CMB": {
+      "prices": [
+        {
+          "time": "12:31",
+          "price": 1045
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 20m"
+    },
+    "CMB to Dubai": {
+      "prices": [
+        {
+          "time": "12:31",
+          "price": 831
+        }
+      ],
+      "airline": "flydubai",
+      "duration": "7h 0m"
+    },
+    "Dubai to CMB": {
+      "prices": [
+        {
+          "time": "12:31",
+          "price": 1710
+        }
+      ],
+      "airline": "Emirates",
+      "duration": "7h 15m"
+    }
   }
 }
