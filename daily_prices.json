@@ -8102,6 +8102,10 @@
         {
           "time": "05:26",
           "price": 2896
+        },
+        {
+          "time": "19:30",
+          "price": 3753
         }
       ],
       "airline": "Singapore Airlines",
@@ -8112,6 +8116,10 @@
         {
           "time": "05:26",
           "price": 934
+        },
+        {
+          "time": "19:30",
+          "price": 853
         }
       ],
       "airline": "AirAsia",
@@ -8122,6 +8130,10 @@
         {
           "time": "05:26",
           "price": 1006
+        },
+        {
+          "time": "19:30",
+          "price": 915
         }
       ],
       "airline": "IndiGo",
@@ -8132,6 +8144,10 @@
         {
           "time": "05:26",
           "price": 846
+        },
+        {
+          "time": "19:30",
+          "price": 859
         }
       ],
       "airline": "SriLankan",
@@ -8142,6 +8158,10 @@
         {
           "time": "05:26",
           "price": 758
+        },
+        {
+          "time": "19:30",
+          "price": 838
         }
       ],
       "airline": "SriLankan",
@@ -8152,6 +8172,10 @@
         {
           "time": "05:26",
           "price": 2034
+        },
+        {
+          "time": "19:30",
+          "price": 1631
         }
       ],
       "airline": "flydubai",
