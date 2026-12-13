@@ -8243,5 +8243,67 @@
       "airline": "Jazeera",
       "duration": "9h 25m"
     }
+  },
+  "2026-12-14": {
+    "KL to CMB": {
+      "prices": [
+        {
+          "time": "02:02",
+          "price": 1662
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 35m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "02:02",
+          "price": 853
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 45m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "02:02",
+          "price": 915
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 25m"
+    },
+    "Chennai to CMB": {
+      "prices": [
+        {
+          "time": "02:02",
+          "price": 859
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 15m"
+    },
+    "CMB to Dubai": {
+      "prices": [
+        {
+          "time": "02:02",
+          "price": 817
+        }
+      ],
+      "airline": "flydubai",
+      "duration": "5h 5m"
+    },
+    "Dubai to CMB": {
+      "prices": [
+        {
+          "time": "02:02",
+          "price": 1359
+        }
+      ],
+      "airline": "Jazeera",
+      "duration": "9h 25m"
+    }
   }
 }
