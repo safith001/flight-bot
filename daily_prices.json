@@ -8398,6 +8398,10 @@
         {
           "time": "09:24",
           "price": 3650
+        },
+        {
+          "time": "20:53",
+          "price": 8027
         }
       ],
       "airline": "Malaysia Airlines",
@@ -8408,6 +8412,10 @@
         {
           "time": "09:24",
           "price": 830
+        },
+        {
+          "time": "20:53",
+          "price": 831
         }
       ],
       "airline": "AirAsia",
@@ -8418,6 +8426,10 @@
         {
           "time": "09:24",
           "price": 650
+        },
+        {
+          "time": "20:53",
+          "price": 518
         }
       ],
       "airline": "FitsAir",
@@ -8428,6 +8440,10 @@
         {
           "time": "09:24",
           "price": 935
+        },
+        {
+          "time": "20:53",
+          "price": 936
         }
       ],
       "airline": "FitsAir",
@@ -8438,6 +8454,10 @@
         {
           "time": "09:24",
           "price": 833
+        },
+        {
+          "time": "20:53",
+          "price": 780
         }
       ],
       "airline": "flydubai",
@@ -8448,6 +8468,10 @@
         {
           "time": "09:24",
           "price": 1732
+        },
+        {
+          "time": "20:53",
+          "price": 1566
         }
       ],
       "airline": "Jazeera",
