@@ -8488,6 +8488,10 @@
         {
           "time": "09:56",
           "price": 3650
+        },
+        {
+          "time": "23:12",
+          "price": 1662
         }
       ],
       "airline": "Malaysia Airlines",
@@ -8506,6 +8510,10 @@
         {
           "time": "16:06",
           "price": 933
+        },
+        {
+          "time": "23:12",
+          "price": 949
         }
       ],
       "airline": "AirAsia",
@@ -8520,6 +8528,10 @@
         {
           "time": "09:56",
           "price": 938
+        },
+        {
+          "time": "23:12",
+          "price": 1174
         }
       ],
       "airline": "FitsAir",
@@ -8558,6 +8570,10 @@
         {
           "time": "16:06",
           "price": 563
+        },
+        {
+          "time": "23:12",
+          "price": 516
         }
       ],
       "airline": "IndiGo",
