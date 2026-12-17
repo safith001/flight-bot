@@ -8502,6 +8502,10 @@
         {
           "time": "09:56",
           "price": 931
+        },
+        {
+          "time": "16:06",
+          "price": 933
         }
       ],
       "airline": "AirAsia",
@@ -8550,6 +8554,10 @@
         {
           "time": "09:56",
           "price": 562
+        },
+        {
+          "time": "16:06",
+          "price": 563
         }
       ],
       "airline": "IndiGo",
