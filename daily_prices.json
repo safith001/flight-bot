@@ -8484,6 +8484,10 @@
         {
           "time": "05:31",
           "price": 7752
+        },
+        {
+          "time": "09:56",
+          "price": 3650
         }
       ],
       "airline": "Malaysia Airlines",
@@ -8494,6 +8498,10 @@
         {
           "time": "05:31",
           "price": 826
+        },
+        {
+          "time": "09:56",
+          "price": 931
         }
       ],
       "airline": "AirAsia",
@@ -8504,6 +8512,10 @@
         {
           "time": "05:31",
           "price": 935
+        },
+        {
+          "time": "09:56",
+          "price": 938
         }
       ],
       "airline": "FitsAir",
@@ -8514,6 +8526,10 @@
         {
           "time": "05:31",
           "price": 775
+        },
+        {
+          "time": "09:56",
+          "price": 797
         }
       ],
       "airline": "flydubai",
@@ -8528,6 +8544,16 @@
       ],
       "airline": "Jazeera",
       "duration": "9h 25m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "09:56",
+          "price": 562
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "1h 25m"
     }
   }
 }
