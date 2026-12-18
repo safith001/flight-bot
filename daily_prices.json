@@ -8733,5 +8733,67 @@
       "airline": "Jazeera",
       "duration": "9h 25m"
     }
+  },
+  "2026-12-19": {
+    "KL to CMB": {
+      "prices": [
+        {
+          "time": "04:05",
+          "price": 3640
+        }
+      ],
+      "airline": "SriLankan",
+      "duration": "3h 30m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "04:05",
+          "price": 679
+        }
+      ],
+      "airline": "Batik Air",
+      "duration": "3h 50m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "04:05",
+          "price": 516
+        }
+      ],
+      "airline": "FitsAir",
+      "duration": "1h 10m"
+    },
+    "Chennai to CMB": {
+      "prices": [
+        {
+          "time": "04:05",
+          "price": 1111
+        }
+      ],
+      "airline": "IndiGo",
+      "duration": "5h 40m"
+    },
+    "CMB to Dubai": {
+      "prices": [
+        {
+          "time": "04:05",
+          "price": 963
+        }
+      ],
+      "airline": "Qatar Airways",
+      "duration": "9h 15m"
+    },
+    "Dubai to CMB": {
+      "prices": [
+        {
+          "time": "04:05",
+          "price": 1886
+        }
+      ],
+      "airline": "Kuwait Airways",
+      "duration": "10h 55m"
+    }
   }
 }
