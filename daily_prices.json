@@ -8740,6 +8740,10 @@
         {
           "time": "04:05",
           "price": 3640
+        },
+        {
+          "time": "07:45",
+          "price": 3640
         }
       ],
       "airline": "SriLankan",
@@ -8750,6 +8754,10 @@
         {
           "time": "04:05",
           "price": 679
+        },
+        {
+          "time": "07:45",
+          "price": 854
         }
       ],
       "airline": "Batik Air",
@@ -8760,6 +8768,10 @@
         {
           "time": "04:05",
           "price": 516
+        },
+        {
+          "time": "07:45",
+          "price": 515
         }
       ],
       "airline": "FitsAir",
@@ -8769,6 +8781,10 @@
       "prices": [
         {
           "time": "04:05",
+          "price": 1111
+        },
+        {
+          "time": "07:45",
           "price": 1111
         }
       ],
@@ -8780,6 +8796,10 @@
         {
           "time": "04:05",
           "price": 963
+        },
+        {
+          "time": "07:45",
+          "price": 960
         }
       ],
       "airline": "Qatar Airways",
@@ -8790,6 +8810,10 @@
         {
           "time": "04:05",
           "price": 1886
+        },
+        {
+          "time": "07:45",
+          "price": 1567
         }
       ],
       "airline": "Kuwait Airways",
