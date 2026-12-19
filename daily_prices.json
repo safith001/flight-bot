@@ -8891,5 +8891,67 @@
       "airline": "Kuwait Airways",
       "duration": "10h 55m"
     }
+  },
+  "2026-12-20": {
+    "KL to CMB": {
+      "prices": [
+        {
+          "time": "03:19",
+          "price": 2593
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 35m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "03:19",
+          "price": 1181
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 45m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "03:19",
+          "price": 515
+        }
+      ],
+      "airline": "FitsAir",
+      "duration": "1h 15m"
+    },
+    "Chennai to CMB": {
+      "prices": [
+        {
+          "time": "03:19",
+          "price": 1442
+        }
+      ],
+      "airline": "FitsAir",
+      "duration": "1h 15m"
+    },
+    "CMB to Dubai": {
+      "prices": [
+        {
+          "time": "03:19",
+          "price": 960
+        }
+      ],
+      "airline": "Qatar Airways",
+      "duration": "8h 25m"
+    },
+    "Dubai to CMB": {
+      "prices": [
+        {
+          "time": "03:19",
+          "price": 1567
+        }
+      ],
+      "airline": "Jazeera",
+      "duration": "9h 25m"
+    }
   }
 }
