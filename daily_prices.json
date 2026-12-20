@@ -8910,6 +8910,10 @@
         {
           "time": "14:37",
           "price": 2071
+        },
+        {
+          "time": "20:53",
+          "price": 2184
         }
       ],
       "airline": "AirAsia",
@@ -8931,6 +8935,10 @@
         },
         {
           "time": "14:37",
+          "price": 1181
+        },
+        {
+          "time": "20:53",
           "price": 1181
         }
       ],
@@ -8954,6 +8962,10 @@
         {
           "time": "14:37",
           "price": 515
+        },
+        {
+          "time": "20:53",
+          "price": 581
         }
       ],
       "airline": "FitsAir",
@@ -8976,6 +8988,10 @@
         {
           "time": "14:37",
           "price": 934
+        },
+        {
+          "time": "20:53",
+          "price": 934
         }
       ],
       "airline": "FitsAir",
@@ -8994,6 +9010,10 @@
         {
           "time": "14:37",
           "price": 815
+        },
+        {
+          "time": "20:53",
+          "price": 836
         }
       ],
       "airline": "Qatar Airways",
@@ -9016,6 +9036,10 @@
         {
           "time": "14:37",
           "price": 1441
+        },
+        {
+          "time": "20:53",
+          "price": 1191
         }
       ],
       "airline": "Jazeera",
