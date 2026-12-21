@@ -9203,5 +9203,47 @@
       "airline": "Jazeera",
       "duration": "9h 25m"
     }
+  },
+  "2026-12-22": {
+    "KL to CMB": {
+      "prices": [
+        {
+          "time": "06:08",
+          "price": 2113
+        }
+      ],
+      "airline": "Malaysia Airlines",
+      "duration": "3h 30m"
+    },
+    "CMB to KL": {
+      "prices": [
+        {
+          "time": "06:08",
+          "price": 1186
+        }
+      ],
+      "airline": "AirAsia",
+      "duration": "3h 45m"
+    },
+    "CMB to Chennai": {
+      "prices": [
+        {
+          "time": "06:08",
+          "price": 517
+        }
+      ],
+      "airline": "FitsAir",
+      "duration": "1h 10m"
+    },
+    "Chennai to CMB": {
+      "prices": [
+        {
+          "time": "06:08",
+          "price": 935
+        }
+      ],
+      "airline": "FitsAir",
+      "duration": "1h 15m"
+    }
   }
 }
