@@ -9060,6 +9060,10 @@
         {
           "time": "08:13",
           "price": 1778
+        },
+        {
+          "time": "13:55",
+          "price": 1811
         }
       ],
       "airline": "SriLankan",
@@ -9078,6 +9082,10 @@
         {
           "time": "08:13",
           "price": 1181
+        },
+        {
+          "time": "13:55",
+          "price": 1185
         }
       ],
       "airline": "AirAsia",
@@ -9096,6 +9104,10 @@
         {
           "time": "08:13",
           "price": 515
+        },
+        {
+          "time": "13:55",
+          "price": 516
         }
       ],
       "airline": "FitsAir",
@@ -9114,6 +9126,10 @@
         {
           "time": "08:13",
           "price": 934
+        },
+        {
+          "time": "13:55",
+          "price": 936
         }
       ],
       "airline": "FitsAir",
@@ -9132,6 +9148,10 @@
         {
           "time": "08:13",
           "price": 815
+        },
+        {
+          "time": "13:55",
+          "price": 817
         }
       ],
       "airline": "flydubai",
@@ -9150,6 +9170,10 @@
         {
           "time": "08:13",
           "price": 1441
+        },
+        {
+          "time": "13:55",
+          "price": 1319
         }
       ],
       "airline": "Jazeera",
